@@ -1,3 +1,4 @@
+/admin /admin/login.html 302!
 /Pricing.html /pricing.html 301!
 /favicon.ico /Tredex-favicon.ico 301!
 /services/listings/* /service-listing.html?slug=:splat 200
