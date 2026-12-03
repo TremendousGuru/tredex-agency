@@ -10,7 +10,7 @@ Create a dedicated Supabase project named `tredex-agency-cms`. Then:
 4. Set the user's server-managed `app_metadata.role` to `admin` using the Supabase dashboard or a trusted server-side Admin API. Do not set this role from user-editable metadata or browser code.
 5. Test login, media upload, draft save, publish/unpublish, and public visibility before using the CMS on the production website.
 
-## Admin URLs
+Import Kawkib projects and reviews as CSV drafts from the Portfolio and Reviews sections. Project CSV columns: `title,slug,client_name,service,summary,cover_image,project_url,featured`. Review CSV columns: `reviewer_name,reviewer_role,source,source_url,review_text,rating,project_title,verified`. Imported records remain unpublished until checked and approved.\n\nSet a GA4 Measurement ID in Admin → Site settings only after creating the GA4 property. Analytics is not activated until a visitor accepts optional analytics cookies.\n\n## Admin URLs
 - `/admin/login.html`
 - `/admin/index.html`
 
