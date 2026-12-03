@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Block common system/admin paths (if they exist)
+Disallow: /admin/
+Disallow: /login/
+Disallow: /private/
+Disallow: /tmp/
+
+# Sitemap reference
+Sitemap: https://tredex-agency.netlify.app/sitemap.xml
