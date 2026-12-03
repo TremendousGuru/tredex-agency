@@ -1,174 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Homepage -->
-  <url>
-    <loc>https://tredex-agency.netlify.app/</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <!-- Core Pages -->
-  <url>
-    <loc>https://tredex-agency.netlify.app/index.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/contact.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/about.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/pricing.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/portfolio.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/faq.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/privacy-policy.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/terms.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/cookies.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Blog Listing -->
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Blog Posts -->
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/is-shopify-worth-it-2026.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/shopify-mistakes-to-avoid.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/what-not-to-sell-on-shopify.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/shopify-downsides.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/why-shopify-stores-fail.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/1000-daily-shopify-visitors.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/ecommerce-disadvantages.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/ecommerce-success-guide.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/types-of-ecommerce-models.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/pillars-of-ecommerce-success.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/c-and-rules-ecommerce-guide.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/most-profitable-online-businesses-2026.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/will-ai-replace-ecommerce.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/biggest-ecommerce-problems.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/80-20-rule-ecommerce-sales.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tredex-agency.netlify.app/blog/60-30-10-sales-rule.html</loc>
-    <lastmod>2026-01-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
+<url><loc>https://tredex-agency.netlify.app/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://tredex-agency.netlify.app/services.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/shopify-growth.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/content-ugc.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/book-marketing.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/web-digital-systems.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/portfolio.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/pricing.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/about.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/contact.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/start-project.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/faq.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/privacy-policy.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/terms.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/cookies.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/1000-daily-shopify-visitors.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/60-30-10-sales-rule.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/80-20-rule-ecommerce-sales.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/biggest-ecommerce-problems.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/c-and-rules-ecommerce-guide.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/ecommerce-disadvantages.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/ecommerce-success-guide.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/is-shopify-worth-it-2026.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/most-profitable-online-businesses-2026.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/pillars-of-ecommerce-success.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/shopify-downsides.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/shopify-mistakes-to-avoid.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/types-of-ecommerce-models.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/what-not-to-sell-on-shopify.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/why-shopify-stores-fail.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://tredex-agency.netlify.app/blog/will-ai-replace-ecommerce.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tredex-agency.netlify.app/service-listing.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tredex-agency.netlify.app/blog-post.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tredex-agency.netlify.app/blog/book-marketing-agency.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tredex-agency.netlify.app/blog/how-to-publish-a-book.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tredex-agency.netlify.app/blog/improve-book-visibility.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

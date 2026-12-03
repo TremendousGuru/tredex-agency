@@ -1,0 +1,4 @@
+/Pricing.html /pricing.html 301!
+/favicon.ico /Tredex-favicon.ico 301!
+/services/listings/* /service-listing.html?slug=:splat 200
+/insights/* /blog-post.html?slug=:splat 200
