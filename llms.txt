@@ -1,0 +1,28 @@
+# Tredex Agency
+
+> Tredex is an independent digital growth studio supporting ecommerce brands, businesses and authors through Shopify and ecommerce services, content and UGC-style creative, book marketing, web development and digital systems.
+
+## Primary website
+- https://tredex-agency.netlify.app/
+
+## Main pages
+- https://tredex-agency.netlify.app/services.html
+- https://tredex-agency.netlify.app/shopify-growth.html
+- https://tredex-agency.netlify.app/content-ugc.html
+- https://tredex-agency.netlify.app/book-marketing.html
+- https://tredex-agency.netlify.app/web-digital-systems.html
+- https://tredex-agency.netlify.app/portfolio.html
+- https://tredex-agency.netlify.app/pricing.html
+- https://tredex-agency.netlify.app/about.html
+- https://tredex-agency.netlify.app/blog.html
+- https://tredex-agency.netlify.app/faq.html
+- https://tredex-agency.netlify.app/contact.html
+
+## Contact
+- Email: tredexhq@gmail.com
+- WhatsApp: https://wa.me/2348106109492
+
+## Scope notes
+- Project pricing is quoted according to requirements and agreed deliverables.
+- Book-focused services cover marketing, promotional creative, trailers, author visibility and reader engagement. Publishing, editing and distribution are not represented as included services unless separately agreed.
+- No guaranteed sales, rankings or marketing outcomes are claimed.
